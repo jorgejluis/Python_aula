@@ -1,0 +1,31 @@
+print("=======REGISTRO DE TICKET=========")
+ticket_id = input("ID do ticket: ")
+solicitante = input("Solicitante: ")
+categoria = input("Categoria: ")
+prioridade = input("Prioridade: ")
+status = input("Status: ")
+
+desc_linha1 = input("Descricao (linha 1): ")
+desc_linha2 = input("Descricao (linha 2): ")
+
+passo1 = input("Passo 1: ")
+passo2 = input("Passo 2: ")
+passo3 = input("Passo 3: ")
+
+print(f"""=============================
+TICKET DE ATENDIMENTO
+=============================
+ID: {ticket_id}
+Solicitante: {solicitante}
+Categoria: {categoria}
+Prioridade: {prioridade}
+Status: {status}
+-----------------------------
+Descricao:
+{desc_linha1}
+{desc_linha2}
+-----------------------------
+Proximos passos:
+- {passo1}
+- {passo2}
+- {passo3}""")
