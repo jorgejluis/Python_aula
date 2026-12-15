@@ -1,0 +1,1 @@
+compras = ["banana", "manga", "laranja
