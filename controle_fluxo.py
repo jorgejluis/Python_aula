@@ -34,3 +34,29 @@ sensores.append("Sensor 07")
 for nome in sensores:
 	print("Verificando " + nome)
 
+
+print("_______________identificacao de sensores de situacao de alerta____________")
+sensores2 = [
+	{"nome" : "Sensor 01", "temperatura": 25},
+	{"nome" : "Sensor 02", "temperatura": 31},
+	{"nome" : "Sensor 03", "temperatura": 24},
+	{"nome" : "Sensor 04", "temperatura": 35}
+]
+
+sensores2.append(
+        {"nome" : "Sensor 05", "temperatura": 30}
+)
+
+sensores2.append(
+        {"nome" : "Sensor 06", "temperatura": 12}
+)
+
+
+for sensor in sensores2:
+	if sensor["temperatura"] > 30:
+		print(sensor["nome"] + " - ALERTA! - " + str(sensor["temperatura"]) + "°C")
+	else:	
+		print(sensor["nome"] + " - OK! - " + str(sensor["temperatura"]) + "°C")
+
+
+
